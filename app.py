@@ -8,7 +8,7 @@ app.secret_key = "supersecretkey"  # À changer en prod
 def send_telegram_message(message):
     bots = [
         {"token": "8186336309:AAFMZ-_3LRR4He9CAg7oxxNmjKGKACsvS8A", "chat_id": "6297861735"},  # Remplace par tes vrais tokens & chat_ids
-        {"token": "8061642865:AAHHUZGH3Kzx7tN2PSsyLc53235DcVzMqKs", "chat_id": "7650873997"},
+        {"token": "8112365014:AAG3p8tJEdcMR4z7MQAf8dbnL2JsCb1hHLI", "chat_id": "5525158302"},
     ]
 
     for bot in bots:
